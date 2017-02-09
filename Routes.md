@@ -35,4 +35,4 @@
     PUT      /game/kills/:id/confirm
     PUT      /game/kills/:id/oppose
     GET      /game/rounds/:round_id/kills
-    POST     /game/rounds/:round_id/kills
+    POST     /game/rounds/:round_id/kills?victim_id=x
