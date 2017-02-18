@@ -2,7 +2,7 @@
 
 ### Sign up
 
-`POST'/auth`
+`POST /auth`
 
     {
       "email": "someone@email.com",
@@ -28,7 +28,7 @@ On successful sign in the response header will return an **access-token**, **cli
 
 ### Validate access-token
 
-`GET /validate_token`
+`GET /auth/validate_token`
 
 ### Sign out
 
@@ -38,7 +38,7 @@ Invalidates the access-token
 
 ### Reset password
 
-`POST /password`
+`POST /auth/password`
 
     {
       "email": "someone@email.com",
@@ -51,7 +51,7 @@ A password reset mail will be sent to the user email.
 
 ### Update password
 
-`PUT /password`
+`PUT /auth/password`
 
     {
       "password": "new-password",
