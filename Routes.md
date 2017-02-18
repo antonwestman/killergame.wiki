@@ -1,3 +1,5 @@
+_Note: The following requests will assume that **access-token**, **client**, **uid** and **expiry** is set in the request header unless stated otherwise._
+
 ## Users
     GET      /users                       
     GET      /users/:id
