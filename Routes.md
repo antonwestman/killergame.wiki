@@ -16,7 +16,7 @@ _Note: The following requests will assume that **access-token**, **client**, **u
 
 `GET /weapons` _is [ransackable](https://github.com/activerecord-hackery/ransack) on name_
 ## Places
-    GET      /places _[ransackable](https://github.com/activerecord-hackery/ransack) on name_
+    GET      /places
     POST     /places?name='somewhere-over-the-rainbow'
     GET      /places/:id
     PATCH    /places/:id
