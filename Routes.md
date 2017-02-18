@@ -1,20 +1,20 @@
 _Note: The following requests will assume that **access-token**, **client**, **uid** and **expiry** is set in the request header unless stated otherwise._
 
 ## Users
-    GET      /users                       
+    GET      /users _[ransackable](https://github.com/activerecord-hackery/ransack) on username, first_name, last_name and email_
     GET      /users/:id
     PATCH    /users/:id
     PUT      /users/:id
 
 ## Weapons
-    GET      /weapons
+    GET      /weapons _[ransackable](https://github.com/activerecord-hackery/ransack) on name_
     POST     /weapons?name='plastic bowl'
     PATCH    /weapons/:id
     PUT      /weapons/:id
     DELETE   /weapons/:id
 
 ## Places
-    GET      /places
+    GET      /places _[ransackable](https://github.com/activerecord-hackery/ransack) on name_
     POST     /places?name='somewhere-over-the-rainbow'
     GET      /places/:id
     PATCH    /places/:id
