@@ -24,18 +24,6 @@ On successful sign up a confirmation mail will be sent to the user email.
 
 On successful sign in the response header will return an **access-token**, **client**, **uid** and **expiry**. These need to be set in the request header for any request that requires authorization.
 
-*Note: The following requests will assume that __access-token__, __client__, __uid__ and __expiry__ is set in the request header unless stated otherwise.*
-
-### Validate access-token
-
-`GET /auth/validate_token`
-
-### Sign out
-
-`DELETE /auth/sign_out`
-
-Invalidates the access-token
-
 ### Reset password
 
 `POST /auth/password`
@@ -47,7 +35,19 @@ Invalidates the access-token
 
 A password reset mail will be sent to the user email.
 
-*Note: This will invalidate any previous access-tokens*
+*Note: Clicking the link in the mail will invalidate any previous access-tokens*
+
+*Note: The following requests will assume that __access-token__, __client__, __uid__ and __expiry__ is set in the request header unless stated otherwise.*
+
+### Validate access-token
+
+`GET /auth/validate_token`
+
+### Sign out
+
+`DELETE /auth/sign_out`
+
+Invalidates the access-token
 
 ### Update password
 
